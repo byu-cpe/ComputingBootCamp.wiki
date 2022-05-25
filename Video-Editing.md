@@ -1,0 +1,1 @@
+Put the brief instructions for editing Bootcamp videos here.
