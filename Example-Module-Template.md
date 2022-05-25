@@ -11,6 +11,14 @@ A more detailed explanation of the importance of this topic can be placed in sum
 ## Installation, Configuration Instructions (As needed) 
 What does a student need to have installed to be able to follow along with the lecture and other activities?
 
+Especially in the earlier modules, this should be geared towards people with very little experience
+
+`apt install this`
+
+`pip3 install something`
+
+Use subheaders and/or ordered/unordered lists to organize setup if it is long.
+
 ## Lecture/Tutorial
 (videos)
 
@@ -23,13 +31,13 @@ This section can be used to summarize key sections from the video or link an ext
 
 This section is particularly important if there is not a recorded lecture yet. 
 
-#### If the written tutorial section is longer than a few lines:
+### If the written tutorial section is longer than a few lines:
 Organize it using subheadings
 
 
 This section can also expand on critical skills that are not in the video
 
-#### Examples of usage can be included either under a "Examples" subheading, or within other subheadings as appropriate
+### Examples of usage can be included either under a "Examples" subheading, or within other subheadings as appropriate
 ```
 Here's some example code to show the topic of this module in action
 ```
