@@ -21,11 +21,15 @@ Some modules will rely on a lecture video
 
 This section can be used to summarize key sections from the video or link an external resource that teaches the same topic
 
-This section is particularly important if there is not a recorded lecture yet
+This section is particularly important if there is not a recorded lecture yet. 
+
+### If this section is longer than a few lines:
+Organize it using subheadings
+
 
 This section can also expand on critical skills that are not in the video
 
-It may be appropriate in this section to include examples of usage:
+### Examples of usage can be included either under a "Examples" subheading, or within other subheadings as appropriate
 ```
 Here's some example code to show the topic of this module in action
 ```
