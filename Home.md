@@ -6,7 +6,7 @@ Welcome to the ComputingBootCamp wiki!
 | Daniel Ross (Wirthlin) | Github | Module Template |
 | Garrett Smith (Wirthlin) | VSCode | Schedule and repository maintenance |
 | Nathan Roberts (Long) | Matlab | Assessment and online Quizzes |
-| Preston Walker (Harrison/Rice) | Python packages/Numpy | **None** |
+| Preston Walker (Harrison/Rice) | Python packages/Numpy | Bootcamp Certificates |
 | Josh Hanni (Wirthlin) | Python intro | **None** |
 | Riley Kirkwood (Harrison/Rice) | CI & Unit testing | Video Editing |
 | Zephram Tripp (Goeders) | make | Badges |
