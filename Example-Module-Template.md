@@ -30,8 +30,8 @@ Example usage:
 Some code
 ```
 
-## Summary/Conclusion?
-Key takaways
+## Conclusion
+Key takeaways
 
 Reminder of why this is important
 
