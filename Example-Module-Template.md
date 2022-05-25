@@ -25,9 +25,9 @@ This section is particularly important if there is not a recorded lecture yet
 
 This section can also expand on critical skills that are not in the video
 
-Example usage:
+It may be appropriate in this section to include examples of usage:
 ```
-Some code
+Here's some example code to show the topic of this module in action
 ```
 
 ## Conclusion
@@ -47,6 +47,7 @@ More complicated activities that may require non-trivial additional study can go
 - Hard project
 
 ## Certify your skills
+This is where we will have badge resources
 
 ## Additional resources
 Somewhat related to follow-up activities, but more geared towards learning additional information
