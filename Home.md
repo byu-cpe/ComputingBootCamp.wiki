@@ -4,7 +4,7 @@ Welcome to the ComputingBootCamp wiki!
 | ------- | ------ | ---------- |
 | Pablo Lopez (Goeders) | cmake | Badges |
 | Daniel Ross (Wirthlin) | Github | Module Template |
-| Garrett Smith (Wirthlin) | VSCode | Schedule and repository maintenance |
+| Garrett Smith (Wirthlin) | VSCode | Schedule and repository maintenance, open source activity |
 | Nathan Roberts (Long) | Matlab | Assessment and online Quizzes |
 | Preston Walker (Harrison/Rice) | Python packages/Numpy | Bootcamp Certificates |
 | Josh Hanni (Wirthlin) | Python intro | Video Editing (old - timestamps) |
