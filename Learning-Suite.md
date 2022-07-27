@@ -15,4 +15,4 @@ Options:
 &nbsp;&nbsp;&nbsp;&nbsp;  -p (participants), creates a summary for each student  
 &nbsp;&nbsp;&nbsp;&nbsp;  -s (summary), creates a summary of bootcamp participation
 
-The csv files downloaded from Learning Suite are missing a comma at the end of the first line so pandas can not process them raw. I had to make a function that edits each file before reading it in. This may not be needed next year.
+The csv files downloaded from Learning Suite are missing a comma at the end of the first line so pandas can not process them raw. I had to make a function that edits each file before reading it in. This may not be needed next year. Additionally, this script is dependent on the participation quizes being in the same format next year.
