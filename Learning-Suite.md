@@ -8,7 +8,7 @@ Will also explain more as to how to create and embed questions
 
 ### Processing data from the Learning Suite participation quizzes:
 
-I have committed `learningsuite_csv_parser.py` in the `BootCampSummary` directory. You can run this to create summaries of participation and feedback.  
+I have committed [learningsuite_csv_parser.py](https://github.com/byu-cpe/ComputingBootCamp/blob/main/BootCampSummary/learningsuite_csv_parser.py) to this repository. You can run this to create summaries of participation and feedback.  
 Options:  
 &nbsp;&nbsp;&nbsp;&nbsp;  -f (file), collects the module data for a single file  
 &nbsp;&nbsp;&nbsp;&nbsp;  -m (modules), creates a summary for each module  
